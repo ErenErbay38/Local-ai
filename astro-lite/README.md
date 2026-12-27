@@ -8,6 +8,18 @@ Astro Lite runs a 4B language model on your own computer. It answers questions, 
   <img src="images/chat.png" alt="Astro Lite's terminal window with a pixel-art astronaut helmet, explaining why the sky is blue and listing the Wikipedia pages it checked" width="420">
 </p>
 
+## Download
+
+Click each file to download it. Save them all in the same folder.
+
+| File | Size |
+|---|---|
+| [**Astro-Lite-Setup.zip.001**](https://github.com/ErenErbay38/Local-ai/releases/download/lite-v1.0/Astro-Lite-Setup.zip.001) | 1.6 GB |
+| [**Astro-Lite-Setup.zip.002**](https://github.com/ErenErbay38/Local-ai/releases/download/lite-v1.0/Astro-Lite-Setup.zip.002) | 1.1 GB |
+| [**JOIN.cmd**](https://github.com/ErenErbay38/Local-ai/releases/download/lite-v1.0/JOIN.cmd) | 1 KB |
+
+Then follow the [installation steps](#installation).
+
 ## What it can do
 
 - **Chat:** ask questions, get ideas, and write or translate text.
@@ -20,7 +32,7 @@ Astro Lite answers in the language you write in. The interface is in English.
 
 ## Astro or Astro Lite?
 
-| | Astro Lite | [Astro](../README.md) |
+| | Astro Lite | [Astro](../astro/README.md) |
 |---|---|---|
 | Model | 4B | 9B |
 | Memory needed | 8 GB of RAM or more | 16 GB of RAM or more |
@@ -75,7 +87,7 @@ A graphics card is not required. On a desktop PC with no dedicated graphics card
 
 The setup package contains the program, the model, Python and Ollama, so installation itself works offline.
 
-1. Open the [Astro Lite 1.0 release](https://github.com/ErenErbay38/Local-ai/releases/tag/lite-v1.0) and download both parts (`Astro-Lite-Setup.zip.001` and `.002`, 2.8 GB in total) and `JOIN.cmd` into the same folder.
+1. [Download](#download) both parts (2.8 GB in total) and `JOIN.cmd` into the same folder.
 2. Double-click `JOIN.cmd`. It joins the parts into `Astro-Lite-Setup.zip` and checks that the file is complete. You can then delete the parts.
 3. Extract the whole zip to a permanent folder, for example `D:\Programs`.
 4. Open the `Astro-Lite` folder and double-click `SETUP.cmd`.
