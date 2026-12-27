@@ -4,6 +4,8 @@
 
 Astro runs a 9B language model on your own computer. It can chat, work with your files, open apps, look at the screen, search the web and remember earlier conversations. No account or subscription is needed.
 
+> **Looking for something lighter?** [Astro Lite](astro-lite/README.md) is a smaller chat version for computers with 8 GB of RAM.
+
 <p align="center">
   <img src="images/chat.png" alt="Astro's terminal window with a pixel-art astronaut, answering the question 'What can you help me with?'" width="420">
 </p>
@@ -65,7 +67,7 @@ A graphics card is not required. Without one, answers are slow: on a desktop PC 
 
 The setup package contains the program, the model, Python and Ollama, so installation itself works offline.
 
-1. Open the [latest release](../../releases/latest) and download all 4 parts (`Astro-Setup.zip.001` to `.004`, 6.3 GB in total) and `JOIN.cmd` into the same folder.
+1. Open the [Astro 1.0 release](https://github.com/ErenErbay38/Local-ai/releases/tag/v1.0) and download all 4 parts (`Astro-Setup.zip.001` to `.004`, 6.3 GB in total) and `JOIN.cmd` into the same folder.
 2. Double-click `JOIN.cmd`. It joins the parts into `Astro-Setup.zip` and checks that the file is complete. You can then delete the parts.
 3. Extract the whole zip to a permanent folder, for example `D:\Programs`.
 4. Open the `Astro` folder and double-click `SETUP.cmd`.
